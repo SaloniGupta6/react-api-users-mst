@@ -1,16 +1,44 @@
-# React + Vite
+# React API Users Experiment - MST Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Experiment Title
+**Fetch Data from API using `useEffect` in React**
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Aim
+To create a React component that fetches user data from an external API and displays it dynamically with interactive features, using React Hooks and CSS for styling.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Objectives
+- Learn to use `useEffect` for API calls.
+- Manage component state with `useState`.
+- Render data dynamically using `map()`.
+- Implement interactive features: search, avatars, modals, and animations.
+- Enhance UI/UX with CSS animations and responsive design.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Folder Structure
+
+react-api-users/
+├── index.html
+├── package.json
+├── vite.config.js
+└── src/
+├── main.jsx # Entry point
+├── App.jsx # Main App component
+├── index.css # Global styles
+└── components/
+└── Users.jsx # User list with API integration and interactive features
+
+Future Enhancements
+Sort users alphabetically by name or email.
+Add pagination for large datasets.
+Move API calls to a separate service file for modularity.
+Enhance modal with more styling and interactive buttons.
+
+Screenshots
+Author
+Saloni Gupta
+MST Lab Submission – Full Stack Experiment
