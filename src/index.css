@@ -1,0 +1,124 @@
+/* src/index.css */
+
+/* General styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa; /* soft light background */
+  color: #333;
+}
+
+.App {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Main heading */
+h1 {
+  color: #1e293b; /* dark gray/navy */
+  font-size: 3rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* Subheading */
+h2 {
+  color: #2563eb; /* blue */
+  margin-bottom: 20px;
+}
+
+/* Search input */
+.search-bar {
+  padding: 10px 15px;
+  width: 250px;
+  max-width: 90%;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 25px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 5px #2563eb33;
+}
+
+/* Users list container */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* User card */
+li {
+  background: #ffffff;
+  margin: 10px 0;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+li:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Clicked effect */
+li:active {
+  transform: scale(0.98);
+}
+
+/* Name styling */
+strong {
+  color: #1e40af; /* deep blue */
+  font-size: 1.2rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Email styling */
+.email {
+  color: #059669; /* green */
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* Loading and error messages */
+p {
+  font-size: 1.2rem;
+  color: #374151;
+  margin-top: 20px;
+}
+
+/* Spinner */
+.spinner {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #2563eb;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .search-bar {
+    width: 90%;
+  }
+}
